@@ -1,0 +1,2567 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>LocalPick | Webs i Google Maps per a negocis d'El Masnou i el Maresme</title>
+  <meta name="description" content="Webs ràpides sense quotes de servidor, optimització de Google Maps, fotos reals al local i expositor NFC+QR per a negocis d'El Masnou i el Maresme. Demana la teva auditoria gratuïta." />
+  <link rel="canonical" href="https://localpick.es/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ca_ES" />
+  <meta property="og:locale:alternate" content="es_ES" />
+  <meta property="og:url" content="https://localpick.es/" />
+  <meta property="og:title" content="LocalPick | Webs i Google Maps que porten clients del poble" />
+  <meta property="og:description" content="Sistema complet de visibilitat local a El Masnou i el Maresme. Auditoria express gratuïta en 24h." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'><path d='M18 2C10.82 2 5 7.82 5 15c0 8.25 9.1 16.9 11.9 19.3a1.7 1.7 0 0 0 2.2 0C21.9 31.9 31 23.25 31 15c0-7.18-5.82-13-13-13Z' fill='%231D4ED8'/><circle cx='18' cy='15' r='7.5' fill='%23FFFFFF'/><path d='M16.2 10.8a.7.7 0 0 1 1.25-.25l3.6 6.8a.7.7 0 0 1-.9 1l-1.9-.75-1.15 1.65a.7.7 0 0 1-1.25-.45l.35-8Z' fill='%231D4ED8'/></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://localpick.es/#website",
+        "url": "https://localpick.es/",
+        "name": "LocalPick",
+        "inLanguage": ["ca", "es"]
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://localpick.es/#business",
+        "name": "LocalPick",
+        "url": "https://localpick.es/",
+        "telephone": "+34651785378",
+        "email": "jan@localpick.es",
+        "description": "Agència de disseny web ràpid i visibilitat a Google Maps per a comerços i serveis locals a El Masnou i el Maresme.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "El Masnou",
+          "addressRegion": "Barcelona",
+          "postalCode": "08320",
+          "addressCountry": "ES"
+        },
+        "areaServed": ["El Masnou", "Premià de Mar", "Premià de Dalt", "Vilassar de Mar", "Vilassar de Dalt", "Teià", "Alella", "Montgat", "Cabrera de Mar", "Mataró"]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: #0F172A;
+      background: #FFFFFF;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    :root {
+      --navy: #0F172A;
+      --navy-2: #1E293B;
+      --blue: #1D4ED8;
+      --blue-bright: #2563EB;
+      --blue-soft: #EFF6FF;
+      --blue-border: #BFDBFE;
+      --green: #059669;
+      --green-soft: #ECFDF5;
+      --green-border: #A7F3D0;
+      --wa: #25D366;
+      --wa-hover: #1FB858;
+      --rose: #E11D48;
+      --rose-soft: #FFF1F2;
+      --rose-border: #FECDD3;
+      --slate: #475569;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --bg-soft: #F8FAFC;
+      --radius-lg: 20px;
+      --shadow: 0 4px 18px -2px rgba(15, 23, 42, 0.06), 0 2px 6px -1px rgba(15, 23, 42, 0.04);
+      --shadow-lg: 0 14px 32px -6px rgba(15, 23, 42, 0.10);
+    }
+
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      letter-spacing: -0.012em;
+      word-spacing: 0.02em;
+      margin: 0;
+    }
+    p { margin: 0; }
+    a { color: inherit; text-decoration: none; }
+    section[id] { scroll-margin-top: 6.4rem; }
+
+    .container {
+      width: 100%;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+    .container-narrow {
+      width: 100%;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    /* BUTTONS */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      font-weight: 700;
+      border-radius: 12px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.16s ease, background 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+      text-align: center;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: var(--blue-bright);
+      color: #FFFFFF;
+      padding: 13px 20px;
+      font-size: 14.5px;
+      box-shadow: 0 8px 18px -4px rgba(37, 99, 235, 0.34);
+    }
+    .btn-primary:hover { background: var(--blue); }
+    .btn-secondary {
+      background: #FFFFFF;
+      color: var(--navy);
+      border-color: var(--border);
+      padding: 13px 20px;
+      font-size: 14.5px;
+    }
+    .btn-secondary:hover { background: var(--bg-soft); border-color: #CBD5E1; }
+    .btn-wa {
+      background: var(--wa);
+      color: #FFFFFF;
+      padding: 14px 20px;
+      font-size: 15px;
+      border-radius: 13px;
+      box-shadow: 0 10px 22px -4px rgba(37, 211, 102, 0.38);
+    }
+    .btn-wa:hover { background: var(--wa-hover); }
+    .btn-sm { padding: 9px 13px; font-size: 13px; border-radius: 10px; white-space: nowrap; }
+
+    /* PILLS & SECTION HEADINGS */
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: var(--blue-soft);
+      color: var(--blue);
+      border: 1px solid var(--blue-border);
+      margin-bottom: 10px;
+      max-width: 100%;
+    }
+    .kicker-rose { background: var(--rose-soft); color: var(--rose); border-color: var(--rose-border); }
+    .kicker-green { background: var(--green-soft); color: var(--green); border-color: var(--green-border); }
+
+    .section-head {
+      text-align: center;
+      max-width: 660px;
+      margin: 0 auto 24px;
+    }
+    .section-head h2 {
+      font-size: clamp(24px, 6vw, 38px);
+      line-height: 1.16;
+      color: var(--navy);
+    }
+    .section-head p {
+      margin-top: 8px;
+      font-size: clamp(14px, 1.9vw, 17px);
+      color: var(--slate);
+    }
+
+    /* HEADER + BARRA DE PESTANYES RÀPIDES EN MÒBIL */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(226, 232, 240, 0.9);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 16px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      min-width: 0;
+    }
+    .brand-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 19px;
+      font-weight: 800;
+      line-height: 1;
+      color: var(--navy);
+    }
+    .brand-title span { color: var(--blue-bright); }
+    .brand-sub {
+      display: block;
+      font-size: 9.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--muted);
+      margin-top: 2px;
+      white-space: nowrap;
+    }
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 24px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--slate);
+    }
+    .nav-links a:hover { color: var(--blue-bright); }
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .header-cta-desktop { display: none; }
+
+    /* PESTANYES DIRECTES EN MÒBIL (1 CLIC PER SALTAR A CADA SECCIÓ) */
+    .mobile-tabs {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px;
+      padding: 6px 12px 8px;
+      border-top: 1px solid #F1F5F9;
+      background: rgba(248, 250, 252, 0.95);
+    }
+    .mobile-tab {
+      flex: 1;
+      text-align: center;
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--slate);
+      padding: 6px 4px;
+      border-radius: 8px;
+      white-space: nowrap;
+      transition: background 0.15s, color 0.15s;
+    }
+    .mobile-tab.active,
+    .mobile-tab:active {
+      background: var(--blue-soft);
+      color: var(--blue);
+    }
+
+    /* LANGUAGE SWITCHER (CA | ES) */
+    .lang-switch {
+      display: inline-flex;
+      background: #F1F5F9;
+      border: 1px solid var(--border);
+      padding: 3px;
+      border-radius: 9px;
+      gap: 2px;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 5px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+    .lang-btn[aria-pressed="true"] {
+      background: #FFFFFF;
+      color: var(--blue);
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.12);
+    }
+
+    .excl-pill {
+      display: none;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--slate);
+    }
+    .dot-green {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--green);
+      flex-shrink: 0;
+    }
+
+    /* 1. HERO COMPACTE */
+    .hero {
+      padding: 28px 0 36px;
+      background: linear-gradient(180deg, #F8FAFC 0%, #FFFFFF 100%);
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-inner {
+      text-align: center;
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .hero h1 {
+      font-size: clamp(30px, 7.6vw, 54px);
+      line-height: 1.1;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+    .hero h1 span { color: var(--blue-bright); }
+    .hero-sub {
+      font-size: clamp(15px, 2vw, 19px);
+      color: var(--slate);
+      max-width: 620px;
+      margin: 0 auto 20px;
+      line-height: 1.5;
+    }
+    .hero-ctas {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      justify-content: center;
+      align-items: stretch;
+      max-width: 500px;
+      margin: 0 auto;
+    }
+    .trust-row {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px 16px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .trust-item { display: inline-flex; align-items: center; gap: 5px; }
+    .trust-item svg { color: var(--blue-bright); flex-shrink: 0; }
+
+    /* RESUM DE 3 PILARS EN 1 SOL BLOC COMPACTE EN MÒBIL */
+    .hero-strip {
+      margin-top: 22px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1fr;
+      overflow: hidden;
+      text-align: left;
+    }
+    .strip-card {
+      padding: 11px 14px;
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      border-bottom: 1px solid #F1F5F9;
+    }
+    .strip-card:last-child { border-bottom: none; }
+    .strip-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--blue-soft);
+      color: var(--blue-bright);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .strip-title { font-size: 13.5px; font-weight: 700; color: var(--navy); line-height: 1.25; }
+    .strip-desc { font-size: 12px; color: var(--muted); margin-top: 1px; line-height: 1.35; }
+
+    /* SECTIONS */
+    .section-soft {
+      padding: 40px 0;
+      background: var(--bg-soft);
+      border-bottom: 1px solid var(--border);
+    }
+    .section-white {
+      padding: 40px 0;
+      background: #FFFFFF;
+      border-bottom: 1px solid var(--border);
+    }
+
+    /* 2. COMPARATIVA COMPACTA */
+    .mobile-toggle {
+      display: flex;
+      background: #E2E8F0;
+      padding: 4px;
+      border-radius: 12px;
+      max-width: 350px;
+      margin: 0 auto 14px;
+    }
+    .mobile-toggle button {
+      flex: 1;
+      border: none;
+      background: transparent;
+      padding: 9px 8px;
+      border-radius: 9px;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--slate);
+      cursor: pointer;
+    }
+    .mobile-toggle button.active-bad {
+      background: #FFFFFF;
+      color: var(--rose);
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+    }
+    .mobile-toggle button.active-good {
+      background: var(--blue-bright);
+      color: #FFFFFF;
+      box-shadow: 0 2px 6px rgba(37, 99, 235, 0.25);
+    }
+    .compare-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
+    .compare-card {
+      background: #FFFFFF;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow);
+    }
+    .compare-card.bad { border-color: var(--rose-border); border-top: 4px solid var(--rose); }
+    .compare-card.good { border: 2px solid var(--blue-bright); border-top: 4px solid var(--blue-bright); }
+    .compare-card.hidden-mobile { display: none; }
+    .compare-body { padding: 18px 16px; }
+    .compare-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .badge-sm {
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 3.5px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .badge-rose { background: var(--rose-soft); color: var(--rose); border: 1px solid var(--rose-border); }
+    .badge-blue { background: var(--blue-soft); color: var(--blue); border: 1px solid var(--blue-border); }
+    .compare-card h3 { font-size: 19px; margin-bottom: 12px; line-height: 1.25; }
+    .check-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .check-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 13.5px;
+      color: var(--slate);
+    }
+    .check-list strong { color: var(--navy); }
+    .icon-circle {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10.5px;
+      font-weight: 800;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .icon-bad { background: #FFE4E6; color: var(--rose); }
+    .icon-good { background: #D1FAE5; color: var(--green); }
+    .compare-foot { padding: 13px 16px; font-size: 13.5px; font-weight: 700; color: var(--navy); }
+    .compare-foot span {
+      display: block;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      margin-bottom: 2px;
+    }
+    .foot-bad { background: var(--rose-soft); border-top: 1px solid var(--rose-border); }
+    .foot-bad span { color: var(--rose); }
+    .foot-good { background: var(--green-soft); border-top: 1px solid var(--green-border); }
+    .foot-good span { color: var(--green); }
+
+    /* 3. QUÈ FEM (RÀPID I COMPACTE: ICONA + TÍTOL EN 1 FILA) */
+    .method-grid { display: grid; grid-template-columns: 1fr; gap: 11px; }
+    .method-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 15px 16px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .method-head {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+    .method-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--blue-soft);
+      color: var(--blue-bright);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .method-num {
+      font-size: 10.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--blue-bright);
+    }
+    .method-card h3 { font-size: 16.5px; line-height: 1.2; color: var(--navy); margin-top: 1px; }
+    .method-card p { font-size: 13.5px; color: var(--slate); line-height: 1.45; }
+    .method-pill {
+      display: inline-block;
+      align-self: flex-start;
+      background: #F1F5F9;
+      color: #334155;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 7px;
+    }
+
+    /* 4. CAS REAL */
+    .case-box {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 18px 16px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      align-items: center;
+    }
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+      margin: 14px 0;
+    }
+    .metric-card {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px 12px;
+    }
+    .metric-val {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(18px, 4.8vw, 23px);
+      font-weight: 800;
+      line-height: 1.15;
+      color: var(--blue-bright);
+      white-space: nowrap;
+    }
+    .metric-val.green { color: var(--green); }
+    .metric-lbl { font-size: 12px; font-weight: 700; color: var(--navy); margin-top: 3px; }
+    .metric-sub { font-size: 11px; color: var(--muted); margin-top: 1px; }
+    .quote-box {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+    .avatar-jb {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--blue-bright);
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .quote-text { font-size: 13px; color: #334155; font-style: italic; }
+    .quote-author { font-size: 11.5px; font-weight: 700; color: var(--navy); margin-top: 4px; }
+    .quote-author span { font-weight: 500; color: var(--muted); }
+
+    .maps-mock {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 12px;
+    }
+    .maps-search {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 500;
+      color: #334155;
+      margin-bottom: 10px;
+    }
+    .maps-search-text { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .maps-area {
+      background: #EFF6FF;
+      background-image: radial-gradient(rgba(37, 99, 235, 0.2) 1px, transparent 1px);
+      background-size: 16px 16px;
+      border: 1px solid #DBEAFE;
+      border-radius: 11px;
+      height: 98px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 10px;
+    }
+    .pin-one {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--blue-bright);
+      color: #FFFFFF;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 0 5px rgba(37, 99, 235, 0.18);
+    }
+    .maps-towns {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-top: 6px;
+    }
+    .maps-card-top {
+      background: #FFFFFF;
+      border: 2px solid var(--blue-bright);
+      border-radius: 11px;
+      padding: 11px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .maps-card-info { min-width: 0; }
+    .stars-line { color: #F59E0B; font-size: 12px; font-weight: 700; margin-top: 1px; white-space: nowrap; }
+    .maps-meta-line { font-size: 11.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .maps-card-faded {
+      margin-top: 8px;
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 8px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+    .maps-comp-name { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .maps-comp-tag { white-space: nowrap; flex-shrink: 0; }
+
+    /* 5. PLANS I PREUS (COMPACTAT + COMPARADOR CARA A CARA BASE VS PRO) */
+    .phase1-card {
+      background: #FFFFFF;
+      border: 2px solid var(--navy);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      margin-bottom: 30px;
+    }
+    .phase1-anchor {
+      background: var(--navy);
+      color: #E2E8F0;
+      padding: 9px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px 12px;
+      font-size: 12px;
+    }
+    .phase1-anchor strong { color: #FFFFFF; }
+    .phase1-anchor s { color: #94A3B8; white-space: nowrap; }
+    .phase1-body {
+      padding: 18px 16px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      align-items: center;
+    }
+    .phase1-top-mobile {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .price-big {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 38px;
+      font-weight: 800;
+      line-height: 1;
+      color: var(--navy);
+      white-space: nowrap;
+    }
+    .price-note { font-size: 12.5px; color: var(--muted); font-weight: 600; margin-top: 5px; }
+    .phase1-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 7px;
+      font-size: 13.5px;
+      color: #334155;
+    }
+    .phase1-list li { display: flex; align-items: flex-start; gap: 7px; }
+    .tick { color: var(--green); font-weight: 800; flex-shrink: 0; }
+    .phase1-foot {
+      background: var(--bg-soft);
+      border-top: 1px solid var(--border);
+      padding: 10px 16px;
+      font-size: 11.5px;
+      color: var(--slate);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 4px 12px;
+    }
+
+    /* TAULA COMPARATIVA CARA A CARA BASE VS PRO (ES VEUEN ELS 2 PLANS ALHORA SENSE DESLIZAR!) */
+    .billing-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 16px;
+      gap: 6px;
+    }
+    .billing-title { font-size: 19px; font-weight: 800; color: var(--navy); text-align: center; line-height: 1.25; }
+    .billing-sub { font-size: 13.5px; color: var(--slate); text-align: center; max-width: 560px; }
+    .billing-toggle {
+      display: inline-flex;
+      background: #E2E8F0;
+      padding: 4px;
+      border-radius: 11px;
+      margin-top: 4px;
+    }
+    .billing-toggle button {
+      border: none;
+      background: transparent;
+      padding: 7px 14px;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--slate);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .billing-toggle button.active {
+      background: #FFFFFF;
+      color: var(--navy);
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+    }
+    .save-badge {
+      background: var(--green-soft);
+      color: var(--green);
+      font-size: 10px;
+      font-weight: 800;
+      padding: 2px 6px;
+      border-radius: 999px;
+    }
+
+    .matrix-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+    }
+    .matrix-table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+    }
+    .matrix-table th,
+    .matrix-table td {
+      padding: 11px 8px;
+      border-bottom: 1px solid #F1F5F9;
+      vertical-align: middle;
+    }
+    .matrix-table th:first-child,
+    .matrix-table td:first-child {
+      width: 48%;
+      text-align: left;
+      padding-left: 14px;
+    }
+    .matrix-table th:nth-child(2),
+    .matrix-table td:nth-child(2) {
+      width: 26%;
+      text-align: center;
+    }
+    .matrix-table th:nth-child(3),
+    .matrix-table td:nth-child(3) {
+      width: 26%;
+      text-align: center;
+      background: #F5F9FF;
+    }
+    .matrix-table thead th {
+      padding-top: 15px;
+      padding-bottom: 13px;
+      border-bottom: 2px solid var(--border);
+      vertical-align: bottom;
+    }
+    .matrix-table thead th:nth-child(3) {
+      border-top: 3px solid var(--blue-bright);
+    }
+    .m-plan-tag {
+      display: inline-block;
+      font-size: 9.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 2px 7px;
+      border-radius: 999px;
+      margin-bottom: 4px;
+    }
+    .m-tag-base { background: #F1F5F9; color: var(--slate); }
+    .m-tag-pro { background: var(--blue-bright); color: #FFFFFF; }
+    .m-plan-name {
+      display: block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--navy);
+    }
+    .m-plan-price {
+      display: block;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(19px, 4.8vw, 26px);
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.1;
+      margin-top: 4px;
+      white-space: nowrap;
+    }
+    .m-plan-price.pro-c { color: var(--blue); }
+    .m-plan-per {
+      display: block;
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .m-feat-title {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.25;
+      display: block;
+    }
+    .m-feat-sub {
+      font-size: 11px;
+      color: var(--muted);
+      line-height: 1.25;
+      display: block;
+      margin-top: 1px;
+    }
+    .m-val {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    .m-val.pro { color: var(--blue); }
+    .m-check { color: var(--green); font-size: 15px; font-weight: 800; }
+    .m-dash { color: #CBD5E1; font-weight: 700; }
+    .matrix-ctas {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      padding: 14px;
+      background: var(--bg-soft);
+      border-top: 1px solid var(--border);
+    }
+    .plans-disclaimer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 12px;
+    }
+
+    /* 6. EXCLUSIVITAT + TIMELINE COMPACTE 3 PASSOS */
+    .excl-banner {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 22px 18px;
+      margin-bottom: 32px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      align-items: center;
+    }
+    .excl-banner h3 { font-size: clamp(20px, 5.2vw, 28px); line-height: 1.2; margin: 8px 0 6px; }
+    .excl-banner p { color: #CBD5E1; font-size: 14px; max-width: 600px; }
+    .excl-tag {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(59, 130, 246, 0.22);
+      border: 1px solid rgba(96, 165, 250, 0.4);
+      color: #BFDBFE;
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+    }
+
+    .steps-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    .step-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 14px 15px;
+      box-shadow: var(--shadow);
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .step-num {
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      background: var(--blue-bright);
+      color: #FFFFFF;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .step-num.green { background: var(--green); }
+    .step-body { flex: 1; min-width: 0; }
+    .step-title-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .step-card h3 { font-size: 16px; line-height: 1.25; }
+    .step-card p { font-size: 13px; color: var(--slate); line-height: 1.45; }
+
+    /* 7. FAQS */
+    .faq-list { display: flex; flex-direction: column; gap: 9px; }
+    details.faq-item {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 14px 15px;
+      transition: border-color 0.15s;
+    }
+    details.faq-item[open] { border-color: var(--blue-border); box-shadow: var(--shadow); }
+    details.faq-item summary {
+      list-style: none;
+      cursor: pointer;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 14.5px;
+      line-height: 1.35;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    details.faq-item summary::-webkit-details-marker { display: none; }
+    details.faq-item summary::after {
+      content: '+';
+      font-size: 19px;
+      font-weight: 700;
+      color: var(--blue-bright);
+      flex-shrink: 0;
+    }
+    details.faq-item[open] summary::after { content: '−'; }
+    .faq-ans {
+      margin-top: 9px;
+      padding-top: 9px;
+      border-top: 1px solid #F1F5F9;
+      font-size: 13.5px;
+      color: var(--slate);
+    }
+
+    /* 8. MICRO-FORMULARI WHATSAPP */
+    .selector-box {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px 16px;
+      box-shadow: var(--shadow);
+      text-align: left;
+      max-width: 660px;
+      margin: 0 auto 18px;
+    }
+    .sel-group { margin-bottom: 14px; }
+    .sel-group:last-child { margin-bottom: 0; }
+    .sel-label {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--blue);
+      margin-bottom: 8px;
+      display: block;
+    }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 7px; }
+    .choice-pill {
+      border: 1px solid var(--border);
+      background: var(--bg-soft);
+      color: var(--navy);
+      padding: 7px 11px;
+      border-radius: 9px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.14s;
+    }
+    .choice-pill[data-active="true"] {
+      background: var(--blue-bright);
+      color: #FFFFFF;
+      border-color: var(--blue-bright);
+      box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+    }
+    .inputs-grid { display: grid; grid-template-columns: 1fr; gap: 11px; margin-top: 12px; }
+    .field-wrap label { display: block; font-size: 12px; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
+    .field-wrap label span { font-weight: 500; color: var(--muted); }
+    .text-input {
+      width: 100%;
+      padding: 11px 13px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: var(--bg-soft);
+      font-family: inherit;
+      font-size: 16px;
+      color: var(--navy);
+    }
+    .text-input:focus {
+      outline: none;
+      background: #FFFFFF;
+      border-color: var(--blue-bright);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+    }
+    .wa-preview {
+      margin-top: 13px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: var(--green-soft);
+      border: 1px solid var(--green-border);
+      font-size: 12.5px;
+      color: #065F46;
+      line-height: 1.45;
+    }
+    .wa-preview strong {
+      display: block;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--green);
+      margin-bottom: 2px;
+    }
+    .cta-direct {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      max-width: 480px;
+      margin: 0 auto;
+    }
+    .cta-direct .btn-wa { width: 100%; }
+    .cta-meta { font-size: 12.5px; font-weight: 600; color: var(--muted); text-align: center; }
+
+    /* 9. FOOTER PREMIUM FOSC (SOL·LUCIONA EL PEU EN MÒBIL I ORDINADOR) */
+    .dark-footer {
+      background: var(--navy);
+      color: #CBD5E1;
+      padding: 40px 0 calc(30px + env(safe-area-inset-bottom));
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .footer-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 10px;
+    }
+    .footer-brand-name {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 20px;
+      font-weight: 800;
+      color: #FFFFFF;
+      line-height: 1;
+    }
+    .footer-brand-name span { color: #60A5FA; }
+    .footer-tagline {
+      font-size: 13.5px;
+      color: #94A3B8;
+      max-width: 300px;
+      line-height: 1.5;
+    }
+    .footer-loc {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 12px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #E2E8F0;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 5px 10px;
+      border-radius: 999px;
+    }
+    .footer-col-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #FFFFFF;
+      margin-bottom: 12px;
+    }
+    .footer-nav {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      font-size: 14px;
+    }
+    .footer-nav a { color: #CBD5E1; font-weight: 500; transition: color 0.15s; }
+    .footer-nav a:hover { color: #FFFFFF; }
+    .footer-contact-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 14px;
+    }
+    .footer-contact-list a {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: #E2E8F0;
+      font-weight: 600;
+    }
+    .footer-contact-list a:hover { color: #60A5FA; }
+    .footer-wa-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(37, 211, 102, 0.15);
+      border: 1px solid rgba(37, 211, 102, 0.35);
+      color: #86EFAC !important;
+      padding: 8px 13px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      width: fit-content;
+    }
+    .footer-wa-pill:hover { background: rgba(37, 211, 102, 0.25); }
+    .footer-bottom {
+      padding-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 12.5px;
+      color: #94A3B8;
+    }
+    .footer-legal-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .footer-legal-links a { color: #CBD5E1; font-weight: 600; }
+    .footer-legal-links a:hover { color: #FFFFFF; }
+
+    /* BARRA INFERIOR MÒBIL: NOMÉS AUDITORIA WHATSAPP (SENSE TRUCAR!) I S'AMAGA A L'INICI I AL FINAL */
+    .mobile-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 60;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-top: 1px solid var(--border);
+      padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+      box-shadow: 0 -6px 20px rgba(15, 23, 42, 0.08);
+      transition: transform 0.24s ease, opacity 0.24s ease;
+    }
+    .mobile-bar .btn-wa {
+      width: 100%;
+      padding: 12px 16px;
+      font-size: 14.5px;
+      border-radius: 11px;
+    }
+    .mobile-bar.is-hidden {
+      transform: translateY(115%);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* RESPONSIVE DESKTOP */
+    @media (min-width: 640px) {
+      .container, .container-narrow { padding: 0 20px; }
+      .header-inner { padding: 13px 20px; }
+      .hero { padding: 50px 0 58px; }
+      .section-soft, .section-white { padding: 62px 0; }
+      .section-head { margin-bottom: 36px; }
+      .hero-ctas { flex-direction: row; }
+      .hero-strip { grid-template-columns: repeat(3, 1fr); margin-top: 34px; }
+      .strip-card { border-bottom: none; border-right: 1px solid #F1F5F9; padding: 16px 18px; }
+      .strip-card:last-child { border-right: none; }
+      .method-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+      .method-card { padding: 22px; }
+      .phase1-list { grid-template-columns: repeat(2, 1fr); gap: 9px 16px; }
+      .steps-grid { grid-template-columns: repeat(3, 1fr); gap: 16px; }
+      .step-card { flex-direction: column; padding: 20px; }
+      .step-title-row { width: 100%; }
+      .inputs-grid { grid-template-columns: 1fr 1fr; }
+      .selector-box { padding: 24px; }
+      .matrix-table th, .matrix-table td { padding: 13px 16px; }
+      .matrix-table th:first-child, .matrix-table td:first-child { padding-left: 22px; width: 52%; }
+      .matrix-table th:nth-child(2), .matrix-table td:nth-child(2) { width: 24%; }
+      .matrix-table th:nth-child(3), .matrix-table td:nth-child(3) { width: 24%; }
+      .m-feat-title { font-size: 14px; }
+      .m-feat-sub { font-size: 12px; }
+      .m-val { font-size: 13.5px; }
+      .m-plan-name { font-size: 17px; }
+      .matrix-ctas { padding: 16px 22px; gap: 14px; }
+      .footer-grid { grid-template-columns: 1.4fr 0.9fr 1.1fr; gap: 36px; }
+      .footer-nav { flex-direction: column; gap: 9px; }
+      .footer-bottom { flex-direction: row; align-items: center; justify-content: space-between; }
+    }
+    @media (min-width: 900px) {
+      section[id] { scroll-margin-top: 4.8rem; }
+      .mobile-tabs { display: none; }
+      .nav-links { display: flex; }
+      .excl-pill { display: inline-flex; }
+      .header-cta-desktop { display: inline-flex; }
+      .mobile-toggle { display: none; }
+      .compare-grid { grid-template-columns: repeat(2, 1fr); }
+      .compare-card.hidden-mobile { display: flex; }
+      .case-box { grid-template-columns: 1.05fr 0.95fr; padding: 34px; gap: 28px; }
+      .phase1-body { grid-template-columns: 0.72fr 1.28fr; padding: 30px 28px; gap: 28px; }
+      .phase1-anchor { padding: 11px 24px; }
+      .phase1-foot { padding: 13px 24px; }
+      .excl-banner { grid-template-columns: 1.4fr 0.6fr; padding: 34px 36px; }
+      .mobile-bar { display: none !important; }
+      .dark-footer { padding: 52px 0 32px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER + PESTANYES RÀPIDES MÒBIL -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="brand">
+        <svg width="32" height="32" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M18 2C10.82 2 5 7.82 5 15c0 8.25 9.1 16.9 11.9 19.3a1.7 1.7 0 0 0 2.2 0C21.9 31.9 31 23.25 31 15c0-7.18-5.82-13-13-13Z" fill="#1D4ED8"/>
+          <circle cx="18" cy="15" r="7.5" fill="#FFFFFF"/>
+          <path d="M16.2 10.8a.7.7 0 0 1 1.25-.25l3.6 6.8a.7.7 0 0 1-.9 1l-1.9-.75-1.15 1.65a.7.7 0 0 1-1.25-.45l.35-8Z" fill="#1D4ED8"/>
+        </svg>
+        <div>
+          <span class="brand-title">Local<span>Pick</span></span>
+          <span class="brand-sub" data-i18n="brandSub">El Masnou · Maresme</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegació principal">
+        <a href="#metode" data-i18n="navMethod">Què fem</a>
+        <a href="#cas-real" data-i18n="navCase">Cas real</a>
+        <a href="#plans" data-i18n="navPlans">Plans</a>
+        <a href="#dubtes" data-i18n="navFaq">Dubtes</a>
+      </nav>
+
+      <div class="header-right">
+        <div class="excl-pill">
+          <span class="dot-green"></span>
+          <span data-i18n="headerExcl">1 negoci per sector</span>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Canviar idioma">
+          <button type="button" id="lang-ca" class="lang-btn" aria-pressed="true" onclick="setLang('ca')">CA</button>
+          <button type="button" id="lang-es" class="lang-btn" aria-pressed="false" onclick="setLang('es')">ES</button>
+        </div>
+        <a href="#auditoria" class="btn btn-primary btn-sm header-cta-desktop" data-i18n="headerCta">Auditoria 0&nbsp;€</a>
+      </div>
+    </div>
+
+    <!-- Pestanyes d'accés directe en mòbil (1 clic -> baixa a la secció) -->
+    <nav class="mobile-tabs" aria-label="Accesos ràpids">
+      <a href="#metode" class="mobile-tab" data-sec="metode" data-i18n="navMethod">Què fem</a>
+      <a href="#cas-real" class="mobile-tab" data-sec="cas-real" data-i18n="navCase">Cas real</a>
+      <a href="#plans" class="mobile-tab" data-sec="plans" data-i18n="navPlans">Plans</a>
+      <a href="#dubtes" class="mobile-tab" data-sec="dubtes" data-i18n="navFaq">Dubtes</a>
+    </nav>
+  </header>
+
+  <!-- 1. HERO -->
+  <section id="hero" class="hero">
+    <div class="container">
+      <div class="hero-inner">
+        <div class="kicker" data-i18n="heroKicker">El Masnou i Maresme · Servei presencial</div>
+        <h1 data-i18n-html="heroH1">Webs i Google Maps que porten <span>clients del poble</span>.</h1>
+        <p class="hero-sub" data-i18n="heroSub">
+          Web ràpida sense quotes de servidor, fitxa de Google Maps optimitzada i expositor físic NFC + QR per sumar ressenyes reals.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#auditoria" class="btn btn-primary">
+            <span data-i18n="heroCta1">Demanar auditoria gratuïta</span>
+            <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#plans" class="btn btn-secondary" data-i18n="heroCta2">Veure plans i preus</a>
+        </div>
+
+        <div class="trust-row">
+          <span class="trust-item">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span data-i18n="trust1">Auditoria en 24h</span>
+          </span>
+          <span class="trust-item">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span data-i18n="trust2">Fotos al local incloses</span>
+          </span>
+          <span class="trust-item">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span data-i18n="trust3">Sense permanència</span>
+          </span>
+        </div>
+      </div>
+
+      <div class="hero-strip">
+        <div class="strip-card">
+          <div class="strip-icon">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <div class="strip-title" data-i18n="strip1Title">Web ultraràpida (0&nbsp;€ de servidor)</div>
+            <div class="strip-desc" data-i18n="strip1Desc">Pensada perquè truquin, escriguin o vinguin.</div>
+          </div>
+        </div>
+        <div class="strip-card">
+          <div class="strip-icon">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <div class="strip-title" data-i18n="strip2Title">Google Maps al 100%</div>
+            <div class="strip-desc" data-i18n="strip2Desc">Categories, serveis, fotos i neteja de duplicats.</div>
+          </div>
+        </div>
+        <div class="strip-card">
+          <div class="strip-icon">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <div class="strip-title" data-i18n="strip3Title">Expositor físic NFC + QR</div>
+            <div class="strip-desc" data-i18n="strip3Desc">Metacrilat A6 al taulell: ressenya en 10 segons.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. COMPARATIVA VISUAL COMPACTA -->
+  <section class="section-soft">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker kicker-rose" data-i18n="compKicker">La realitat al teu poble</span>
+        <h2 data-i18n="compTitle">Passar desapercebut o ser la primera opció.</h2>
+        <p data-i18n="compSub">Un veí decideix en menys de 10 segons a quin negoci entra o truca.</p>
+      </div>
+
+      <div class="mobile-toggle">
+        <button id="btn-bad" class="active-bad" type="button" onclick="toggleCompare('bad')" data-i18n="compBtnBad">✕ Sense optimitzar</button>
+        <button id="btn-good" type="button" onclick="toggleCompare('good')" data-i18n="compBtnGood">✓ Amb LocalPick</button>
+      </div>
+
+      <div class="compare-grid">
+        <article id="card-bad" class="compare-card bad">
+          <div class="compare-body">
+            <div class="compare-top">
+              <span class="badge-sm badge-rose" data-i18n="compBadBadge">Sense optimitzar</span>
+              <span style="font-size:11.5px; color:var(--muted); font-weight:600;" data-i18n="compBadMeta">El que passa ara</span>
+            </div>
+            <h3 data-i18n="compBadTitle">Negoci invisible a Google</h3>
+            <ul class="check-list">
+              <li>
+                <span class="icon-circle icon-bad">✕</span>
+                <span data-i18n-html="compBad1"><strong>Perdut al mapa:</strong> gairebé ningú baixa; truquen als primers amb bona nota.</span>
+              </li>
+              <li>
+                <span class="icon-circle icon-bad">✕</span>
+                <span data-i18n-html="compBad2"><strong>Fitxa abandonada:</strong> sense fotos reals, horaris antics o fitxes duplicades.</span>
+              </li>
+              <li>
+                <span class="icon-circle icon-bad">✕</span>
+                <span data-i18n-html="compBad3"><strong>Sense web o web lenta:</strong> el client no veu clar què fas i marxa al del costat.</span>
+              </li>
+            </ul>
+          </div>
+          <div class="compare-foot foot-bad">
+            <span data-i18n="compFootLbl">Resultat</span>
+            <div data-i18n="compBadFoot">Veïns del poble acaben a la competència sense saber que existeixes.</div>
+          </div>
+        </article>
+
+        <article id="card-good" class="compare-card good hidden-mobile">
+          <div class="compare-body">
+            <div class="compare-top">
+              <span class="badge-sm badge-blue" data-i18n="compGoodBadge">Sistema LocalPick</span>
+              <span style="font-size:11.5px; color:var(--green); font-weight:700;" data-i18n="compGoodMeta">Objectiu directe</span>
+            </div>
+            <h3 data-i18n="compGoodTitle">Referent del teu poble</h3>
+            <ul class="check-list">
+              <li>
+                <span class="icon-circle icon-good">✓</span>
+                <span data-i18n-html="compGood1"><strong>Visibilitat sòlida a Maps:</strong> categories exactes i senyals locals per sortir primer.</span>
+              </li>
+              <li>
+                <span class="icon-circle icon-good">✓</span>
+                <span data-i18n-html="compGood2"><strong>Imatge real i ressenyes:</strong> fotos pròpies i expositor NFC + QR que suma opinions.</span>
+              </li>
+              <li>
+                <span class="icon-circle icon-good">✓</span>
+                <span data-i18n-html="compGood3"><strong>Web directa al gra:</strong> serveis clars i contacte en 1 clic des del mòbil.</span>
+              </li>
+            </ul>
+          </div>
+          <div class="compare-foot foot-good">
+            <span data-i18n="compFootLbl2">Resultat</span>
+            <div data-i18n="compGoodFoot">Canal estable de clients nous que complementa el boca a boca tot l'any.</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. QUÈ FEM (4 PECES RÀPIDES I ESCANEJABLES) -->
+  <section id="metode" class="section-white">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker" data-i18n="methodKicker">Què fem</span>
+        <h2 data-i18n="methodTitle">4 peces concretes. Sense tecnicismes.</h2>
+      </div>
+
+      <div class="method-grid">
+        <article class="method-card">
+          <div class="method-head">
+            <div class="method-icon">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <div class="method-num">01</div>
+              <h3 data-i18n="m1Title">Web ràpida a mida</h3>
+            </div>
+          </div>
+          <p data-i18n="m1Desc">Dissenyada per al mòbil i enfocada al teu canal real (trucades, WhatsApp o visites). Sense WordPress ni quotes de servidor.</p>
+          <span class="method-pill" data-i18n="m1Tag1">0&nbsp;€ de servidor · Càrrega instantània</span>
+        </article>
+
+        <article class="method-card">
+          <div class="method-head">
+            <div class="method-icon">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <div class="method-num">02</div>
+              <h3 data-i18n="m2Title">Google Business Profile</h3>
+            </div>
+          </div>
+          <p data-i18n="m2Desc">Categories, serveis, descripció SEO local, revisió de fitxes duplicades i enllaç web amb seguiment de clics.</p>
+          <span class="method-pill" data-i18n="m2Tag2">SEO Local · Més visibilitat al mapa</span>
+        </article>
+
+        <article class="method-card">
+          <div class="method-head">
+            <div class="method-icon">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 13a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <div class="method-num">03</div>
+              <h3 data-i18n="m3Title">Fotos reals + marca polida</h3>
+            </div>
+          </div>
+          <p data-i18n="m3Desc">Venim 15 minuts al teu local, fem les fotos reals d'espai, producte i equip, i adaptem el teu logo i colors al format digital.</p>
+          <span class="method-pill" data-i18n="m3Tag1">Sessió presencial de 15 min inclosa</span>
+        </article>
+
+        <article class="method-card">
+          <div class="method-head">
+            <div class="method-icon">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <div class="method-num">04</div>
+              <h3 data-i18n="m4Title">Expositor NFC + QR de taulell</h3>
+            </div>
+          </div>
+          <p data-i18n="m4Desc">Suport personalitzat en metacrilat A6 (doble cara CA/ES) amb xip NFC i QR programats per rebre ressenyes en 10 segons.</p>
+          <span class="method-pill" data-i18n="m4Tag1">Suport físic programat inclòs</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. CAS REAL -->
+  <section id="cas-real" class="section-soft">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker kicker-green" data-i18n="caseKicker">Cas verificat</span>
+        <h2 data-i18n="caseTitle">Resultat real a El Masnou.</h2>
+      </div>
+
+      <div class="case-box">
+        <div>
+          <span class="badge-sm badge-blue" style="margin-bottom:8px; display:inline-block;" data-i18n="caseBadge">El Masnou · Baix Maresme</span>
+          <h3 style="font-size:23px; margin-bottom:6px;">Jardineria Bayma</h3>
+          <p style="font-size:14px; color:var(--slate);" data-i18n="caseDesc">
+            Van passar de no rebre cap trucada via internet a captar clients nous directament des de Google Maps a la seva zona.
+          </p>
+
+          <div class="metrics-grid">
+            <div class="metric-card">
+              <div class="metric-val" data-i18n="caseM1Val">0 → Actiu</div>
+              <div class="metric-lbl" data-i18n="caseM1Lbl">Clients via Google</div>
+              <div class="metric-sub" data-i18n="caseM1Sub">Més enllà del boca a boca</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-val green">Top 1</div>
+              <div class="metric-lbl" data-i18n="caseM2Lbl">A Google Maps</div>
+              <div class="metric-sub" data-i18n="caseM2Sub">4,8 ★ · 23 ressenyes</div>
+            </div>
+          </div>
+
+          <div class="quote-box">
+            <div class="avatar-jb">JB</div>
+            <div>
+              <p class="quote-text" data-i18n="caseQuote">«Abans no ens trucava ningú per internet. Ara ens entren clients nous directament des de Google Maps.»</p>
+              <div class="quote-author">Jardineria Bayma <span>— El Masnou</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="maps-mock">
+          <div class="maps-search">
+            <span class="maps-search-text" data-i18n="mapSearch">jardineria i manteniment maresme</span>
+            <span class="badge-sm badge-blue" data-i18n="mapVerified">Verificat</span>
+          </div>
+          <div class="maps-area">
+            <div class="pin-one">#1</div>
+            <div class="maps-towns">El Masnou · Alella · Teià</div>
+          </div>
+          <div class="maps-card-top">
+            <div class="maps-card-info">
+              <div style="font-weight:800; font-size:14px; color:var(--navy);">Jardineria Bayma</div>
+              <div class="stars-line">4,8 ★★★★★</div>
+              <div class="maps-meta-line" data-i18n="mapCat">23 ressenyes · El Masnou</div>
+            </div>
+            <a href="#auditoria" class="btn btn-primary btn-sm" data-i18n="mapBtn">Vull això</a>
+          </div>
+          <div class="maps-card-faded">
+            <span class="maps-comp-name" data-i18n="mapComp">2. Competidor local (3,9 ★ · 6)</span>
+            <span class="maps-comp-tag" data-i18n="mapNoWeb">Sense web</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. PLANS I PREUS (COMPACTE + TAULA COMPARATIVA BASE VS PRO SENSE DESLIZAR!) -->
+  <section id="plans" class="section-white">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker" data-i18n="plansKicker">Transparència total</span>
+        <h2 data-i18n="plansTitle">Preus clars, sense permanència.</h2>
+      </div>
+
+      <!-- FASE 1 COMPACTA -->
+      <div class="phase1-card">
+        <div class="phase1-anchor">
+          <span data-i18n-html="p1Anchor1">Agència a Barcelona: <s>1.200&nbsp;€ – 1.800&nbsp;€</s></span>
+          <strong data-i18n="p1Anchor2">Tarifa local Maresme · 0&nbsp;€ de servidor</strong>
+        </div>
+        <div class="phase1-body">
+          <div>
+            <div class="phase1-top-mobile">
+              <div>
+                <span class="badge-sm badge-blue" style="margin-bottom:6px; display:inline-block;" data-i18n="p1Badge">Fase 1 · Pagament únic</span>
+                <h3 style="font-size:21px;" data-i18n="p1Name">Pack Visibilitat Local</h3>
+              </div>
+              <div class="price-big">390&nbsp;€</div>
+            </div>
+            <div class="price-note" data-i18n="p1Note">50% inici (195&nbsp;€) · 50% entrega (195&nbsp;€)</div>
+            <a href="#auditoria" class="btn btn-primary" style="width:100%; margin-top:14px;" data-i18n="p1Cta">Començar amb auditoria 0&nbsp;€</a>
+          </div>
+
+          <ul class="phase1-list">
+            <li><span class="tick">✓</span><span data-i18n-html="p1Item1"><strong>Web ràpida (1 idioma)</strong> sense quotes de servidor.</span></li>
+            <li><span class="tick">✓</span><span data-i18n-html="p1Item2"><strong>Google Maps optimitzat</strong> + neteja de duplicats.</span></li>
+            <li><span class="tick">✓</span><span data-i18n-html="p1Item3"><strong>Sessió de 15 min de fotos reals</strong> + logo SVG.</span></li>
+            <li><span class="tick">✓</span><span data-i18n-html="p1Item4"><strong>1 Expositor físic NFC + QR</strong> A6 doble cara.</span></li>
+            <li><span class="tick">✓</span><span data-i18n-html="p1Item5"><strong>Textos legals, SEO local</strong> i Search Console.</span></li>
+            <li><span class="tick">✓</span><span data-i18n-html="p1Item6"><strong>1r mes de seguiment inclòs</strong> de cortesia.</span></li>
+          </ul>
+        </div>
+        <div class="phase1-foot">
+          <span data-i18n-html="p1Foot1"><strong>Extres:</strong> Bilingüe CA/ES (+90&nbsp;€) · Expositor extra (+25&nbsp;€).</span>
+          <span data-i18n="p1Foot2">Domini (~12&nbsp;€/any) a nom teu · Llest en 2–3 setmanes.</span>
+        </div>
+      </div>
+
+      <!-- FASE 2: COMPARADOR CARA A CARA LOCALPICK BASE VS PRO -->
+      <div class="billing-wrap">
+        <h3 class="billing-title" data-i18n="p2Title">Seguiment opcional (Mes 2+)</h3>
+        <p class="billing-sub" data-i18n="p2Sub">Compara els dos plans d'un cop d'ull. Sense permanència:</p>
+        <div class="billing-toggle" role="tablist" aria-label="Freqüència de pagament">
+          <button id="bill-month" class="active" type="button" onclick="setBilling('month')" data-i18n="billMonth">Mensual</button>
+          <button id="bill-quarter" type="button" onclick="setBilling('quarter')" data-i18n-html="billQuarter">Trimestral <span class="save-badge">Estalvia</span></button>
+        </div>
+      </div>
+
+      <div class="matrix-card">
+        <table class="matrix-table">
+          <thead>
+            <tr>
+              <th style="font-size:12px; color:var(--muted); font-weight:700; text-transform:uppercase; letter-spacing:0.05em;" data-i18n="mColFeat">Què inclou</th>
+              <th>
+                <span class="m-plan-tag m-tag-base" data-i18n="baseTag">Essencial</span>
+                <span class="m-plan-name">Base</span>
+                <span id="price-base" class="m-plan-price">49&nbsp;€</span>
+                <span id="period-base" class="m-plan-per">/ mes</span>
+              </th>
+              <th>
+                <span class="m-plan-tag m-tag-pro" data-i18n="proTag">Complet</span>
+                <span class="m-plan-name">Pro</span>
+                <span id="price-pro" class="m-plan-price pro-c">79&nbsp;€</span>
+                <span id="period-pro" class="m-plan-per">/ mes</span>
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <span class="m-feat-title" data-i18n="fRevT">Respostes a ressenyes</span>
+                <span class="m-feat-sub" data-i18n="fRevS">SEO local + escut crítiques</span>
+              </td>
+              <td><span class="m-check">✓</span></td>
+              <td><span class="m-check">✓</span></td>
+            </tr>
+            <tr>
+              <td>
+                <span class="m-feat-title" data-i18n="fPostT">Publicacions a Maps</span>
+                <span class="m-feat-sub" data-i18n="fPostS">Ofertes, novetats i fotos</span>
+              </td>
+              <td><span class="m-val" data-i18n="vPostBase">1 / mes</span></td>
+              <td><span class="m-val pro" data-i18n="vPostPro">3–4 / mes</span></td>
+            </tr>
+            <tr>
+              <td>
+                <span class="m-feat-title" data-i18n="fEditT">Canvis per WhatsApp</span>
+                <span class="m-feat-sub" data-i18n="fEditS">Horaris, festius i avisos</span>
+              </td>
+              <td><span class="m-val" data-i18n="vEditBase">1 / mes</span></td>
+              <td><span class="m-val pro" data-i18n="vEditPro">Fins a 3</span></td>
+            </tr>
+            <tr>
+              <td>
+                <span class="m-feat-title" data-i18n="fShieldT">Escut Maps + Informes</span>
+                <span class="m-feat-sub" data-i18n="fShieldS">Anti-canvis i resum 1 min</span>
+              </td>
+              <td><span class="m-check">✓</span></td>
+              <td><span class="m-check">✓</span></td>
+            </tr>
+            <tr>
+              <td>
+                <span class="m-feat-title" data-i18n="fGeoT">SEO i GEO trimestral</span>
+                <span class="m-feat-sub" data-i18n="fGeoS">Optimització Google + IA</span>
+              </td>
+              <td><span class="m-dash">—</span></td>
+              <td><span class="m-check">✓</span></td>
+            </tr>
+            <tr>
+              <td>
+                <span class="m-feat-title" data-i18n="fDomT">Renovació de domini</span>
+                <span class="m-feat-sub" data-i18n="fDomS">Anual inclosa</span>
+              </td>
+              <td><span class="m-dash">—</span></td>
+              <td><span class="m-check">✓</span></td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="matrix-ctas">
+          <a id="cta-base" href="https://wa.me/34651785378?text=Hola%20Jan,%20m'interessa%20informaci%C3%B3%20sobre%20el%20pla%20LocalPick%20Base." target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" data-i18n="baseCta">Consultar Base</a>
+          <a id="cta-pro" href="https://wa.me/34651785378?text=Hola%20Jan,%20m'interessa%20informaci%C3%B3%20sobre%20el%20pla%20LocalPick%20Pro." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="proCta">Consultar Pro</a>
+        </div>
+      </div>
+      <p id="plans-note" class="plans-disclaimer" data-i18n="plansDisc">100% opcional i sense permanència. Si només vols la Fase 1 (390&nbsp;€), la web segueix activa sense cap quota.</p>
+    </div>
+  </section>
+
+  <!-- 6. EXCLUSIVITAT (SENSE EXEMPLES DE SECTORS) + 3 PASSOS COMPACTES -->
+  <section class="section-soft">
+    <div class="container">
+      <div class="excl-banner">
+        <div>
+          <span class="excl-tag" data-i18n="exclTag">Garantia d'Exclusivitat Local</span>
+          <h3 data-i18n="exclTitle">Només treballem amb 1 negoci per sector i municipi.</h3>
+          <p data-i18n="exclDesc">
+            Quan treballem amb el teu negoci, bloquegem la teva especialitat al teu municipi. Mai treballarem per a la teva competència directa.
+          </p>
+        </div>
+        <div>
+          <a href="#auditoria" class="btn btn-primary" style="width:100%;" data-i18n="exclCta">Comprovar disponibilitat</a>
+        </div>
+      </div>
+
+      <div class="section-head">
+        <span class="kicker" data-i18n="stepsKicker">Com treballem</span>
+        <h2 data-i18n="stepsTitle">En marxa en 3 passos.</h2>
+      </div>
+
+      <div class="steps-grid">
+        <article class="step-card">
+          <span class="step-num">1</span>
+          <div class="step-body">
+            <div class="step-title-row">
+              <h3 data-i18n="s1Title">Auditoria gratuïta</h3>
+              <span class="badge-sm badge-blue" data-i18n="s1Badge">24 h</span>
+            </div>
+            <p data-i18n="s1Desc">Revisem la teva web i Google Maps i t'ensenyem què frena trucades davant la competència.</p>
+          </div>
+        </article>
+
+        <article class="step-card">
+          <span class="step-num">2</span>
+          <div class="step-body">
+            <div class="step-title-row">
+              <h3 data-i18n="s2Title">Visita al local</h3>
+              <span class="badge-sm badge-blue" data-i18n="s2Badge">15 min</span>
+            </div>
+            <p data-i18n="s2Desc">Qüestionari curt perquè la web quedi al teu gust i sessió ràpida de fotos reals.</p>
+          </div>
+        </article>
+
+        <article class="step-card">
+          <span class="step-num green">3</span>
+          <div class="step-body">
+            <div class="step-title-row">
+              <h3 data-i18n="s3Title">Llançament + NFC</h3>
+              <span class="badge-sm" style="background:var(--green-soft); color:var(--green); border:1px solid var(--green-border);" data-i18n="s3Badge">2–3 set.</span>
+            </div>
+            <p data-i18n="s3Desc">Publiquem la web, deixem Maps al dia i t'entreguem l'expositor programat per sumar ressenyes.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. DUBTES FREQÜENTS -->
+  <section id="dubtes" class="section-white">
+    <div class="container-narrow">
+      <div class="section-head">
+        <span class="kicker" data-i18n="faqKicker">Preguntes freqüents</span>
+        <h2 data-i18n="faqTitle">Respostes clares abans de parlar.</h2>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary data-i18n="faq1Q">No tinc temps per fer fotos ni escriure textos. Com ho fem?</summary>
+          <p class="faq-ans" data-i18n="faq1A">Ho fem nosaltres. Només ens calen 15 minuts al teu local per fer-te unes preguntes concretes i tirar les fotos reals. La redacció, el disseny i la configuració de Google Maps van 100% a càrrec nostre.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="faq2Q">Hi ha alguna quota mensual obligatòria per mantenir la web activa?</summary>
+          <p class="faq-ans" data-i18n="faq2A">No. El Pack Visibilitat Local (390 €) és un pagament únic i inclou allotjament sense quotes mensuals de servidor. Només pagaràs la renovació del teu domini (~12 €/any). Els plans LocalPick Base i Pro són 100% opcionals.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="faq3Q">El domini és meu? Què passa si ja tinc correu corporatiu (info@...)?</summary>
+          <p class="faq-ans" data-i18n="faq3A">El domini sempre va registrat al teu nom i propietat. Si ja tens domini i bústies de correu corporatiu actives, respectem intacta la configuració del teu correu perquè no perdis ni un sol missatge durant el canvi.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="faq4Q">Què rebo exactament amb l'auditoria express gratuïta?</summary>
+          <p class="faq-ans" data-i18n="faq4A">Analitzem personalment la teva fitxa de Google Maps i la teva web davant de 2 competidors del teu poble, i t'entreguem un diagnòstic clar d'1 full amb les 3 millores prioritàries per guanyar més trucades i visites. Sense compromís.</p>
+        </details>
+        <details class="faq-item">
+          <summary data-i18n="faq5Q">Com funciona la garantia d'exclusivitat per sector?</summary>
+          <p class="faq-ans" data-i18n="faq5A">Només treballem amb un únic negoci de cada especialitat per municipi mentre duri el projecte i de forma continuada mentre mantinguis actiu un pla mensual.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. MICRO-FORMULARI WHATSAPP -->
+  <section id="auditoria" class="section-soft" style="border-bottom:none;">
+    <div class="container">
+      <div class="section-head" style="margin-bottom:20px;">
+        <span class="kicker" data-i18n="audKicker">Auditoria Express Gratuïta · 24h</span>
+        <h2 data-i18n="audTitle">Descobreix què pots millorar a Google sense compromís.</h2>
+        <p data-i18n="audSub">Escriu el teu negoci i poble (o prem el botó directament) i t'obriré el WhatsApp preparat.</p>
+      </div>
+
+      <div class="selector-box">
+        <div class="sel-group">
+          <span class="sel-label" data-i18n="selTypeLbl">1. Tipus de negoci (1 clic)</span>
+          <div class="pill-row" id="sector-pills">
+            <button type="button" class="choice-pill" data-active="true" data-key="comerc" data-i18n="pillComerc">Comerç / Botiga</button>
+            <button type="button" class="choice-pill" data-active="false" data-key="clinica" data-i18n="pillClinica">Clínica / Salut</button>
+            <button type="button" class="choice-pill" data-active="false" data-key="ofici" data-i18n="pillOfici">Taller / Ofici</button>
+            <button type="button" class="choice-pill" data-active="false" data-key="hostaleria" data-i18n="pillHostaleria">Restauració</button>
+            <button type="button" class="choice-pill" data-active="false" data-key="altre" data-i18n="pillAltre">Un altre</button>
+          </div>
+        </div>
+
+        <div class="inputs-grid">
+          <div class="field-wrap">
+            <label for="input-biz" data-i18n-html="lblBiz">Nom del teu negoci <span>(opcional)</span></label>
+            <input id="input-biz" type="text" class="text-input" placeholder="Ex. Nom del teu negoci..." autocomplete="organization" />
+          </div>
+          <div class="field-wrap">
+            <label for="input-town" data-i18n-html="lblTown">El teu poble o ciutat <span>(opcional)</span></label>
+            <input id="input-town" type="text" list="maresme-towns" class="text-input" placeholder="Ex. El Masnou, Premià de Mar..." autocomplete="address-level2" />
+            <datalist id="maresme-towns">
+              <option value="El Masnou"></option>
+              <option value="Premià de Mar"></option>
+              <option value="Premià de Dalt"></option>
+              <option value="Vilassar de Mar"></option>
+              <option value="Vilassar de Dalt"></option>
+              <option value="Teià"></option>
+              <option value="Alella"></option>
+              <option value="Montgat"></option>
+              <option value="Tiana"></option>
+              <option value="Cabrera de Mar"></option>
+              <option value="Cabrils"></option>
+              <option value="Mataró"></option>
+            </datalist>
+          </div>
+        </div>
+
+        <div class="wa-preview">
+          <strong data-i18n="waPreviewLbl">Missatge que s'obrirà al WhatsApp:</strong>
+          <span id="wa-preview-text"></span>
+        </div>
+      </div>
+
+      <div class="cta-direct">
+        <a id="wa-dynamic-btn" class="btn btn-wa" href="https://wa.me/34651785378" target="_blank" rel="noopener noreferrer">
+          <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+          <span data-i18n="waBtnText">Demanar auditoria per WhatsApp</span>
+        </a>
+        <div class="cta-meta" data-i18n="ctaDirect">Resposta directa per WhatsApp en menys de 24h · Sense compromís</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. FOOTER PREMIUM FOSC -->
+  <footer id="site-footer" class="dark-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#" class="footer-brand">
+            <svg width="32" height="32" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M18 2C10.82 2 5 7.82 5 15c0 8.25 9.1 16.9 11.9 19.3a1.7 1.7 0 0 0 2.2 0C21.9 31.9 31 23.25 31 15c0-7.18-5.82-13-13-13Z" fill="#2563EB"/>
+              <circle cx="18" cy="15" r="7.5" fill="#FFFFFF"/>
+              <path d="M16.2 10.8a.7.7 0 0 1 1.25-.25l3.6 6.8a.7.7 0 0 1-.9 1l-1.9-.75-1.15 1.65a.7.7 0 0 1-1.25-.45l.35-8Z" fill="#2563EB"/>
+            </svg>
+            <span class="footer-brand-name">Local<span>Pick</span></span>
+          </a>
+          <p class="footer-tagline" data-i18n="footerTagline">Webs ràpides, Google Maps i sistemes de ressenyes per a negocis locals del Maresme.</p>
+          <span class="footer-loc">
+            <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>El Masnou, Maresme (Barcelona)</span>
+          </span>
+        </div>
+
+        <div>
+          <div class="footer-col-title" data-i18n="footerNavTitle">Seccions</div>
+          <ul class="footer-nav">
+            <li><a href="#metode" data-i18n="navMethod">Què fem</a></li>
+            <li><a href="#cas-real" data-i18n="navCase">Cas real</a></li>
+            <li><a href="#plans" data-i18n="navPlans">Plans i preus</a></li>
+            <li><a href="#dubtes" data-i18n="navFaq">Dubtes</a></li>
+            <li><a href="#auditoria" data-i18n="headerCta">Auditoria 0&nbsp;€</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title" data-i18n="footerContactTitle">Contacte directe</div>
+          <ul class="footer-contact-list">
+            <li>
+              <a id="footer-wa-link" class="footer-wa-pill" href="https://wa.me/34651785378" target="_blank" rel="noopener noreferrer">
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+                <span data-i18n="footerWaCta">Escriure per WhatsApp</span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:jan@localpick.es">
+                <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>jan@localpick.es</span>
+              </a>
+            </li>
+            <li style="font-size:13px; color:#94A3B8;">
+              WhatsApp: 651 78 53 78
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 LocalPick · Jan Martínez</div>
+        <div class="footer-legal-links">
+          <a href="/aviso-legal.html" data-i18n="footerLegal">Avís Legal</a>
+          <a href="/privacidad.html" data-i18n="footerPrivacy">Política de Privacitat</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BARRA FLOTANT MÒBIL: NOMÉS AUDITORIA WHATSAPP (SENSE TRUCAR!) · S'AMAGA AL HERO I AL FINAL -->
+  <div id="mobile-bar" class="mobile-bar is-hidden" aria-label="Acció ràpida mòbil">
+    <a id="wa-mobile-btn" href="#auditoria" class="btn btn-wa">
+      <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+      <span data-i18n="mobWa">Auditoria gratuïta (0&nbsp;€)</span>
+    </a>
+  </div>
+
+  <script>
+    const i18n = {
+      ca: {
+        metaTitle: "LocalPick | Webs i Google Maps per a negocis d'El Masnou i el Maresme",
+        metaDesc: "Webs ràpides sense quotes de servidor, optimització de Google Maps, fotos reals al local i expositor NFC+QR per a negocis d'El Masnou i el Maresme. Demana la teva auditoria gratuïta.",
+        brandSub: "El Masnou · Maresme",
+        navMethod: "Què fem",
+        navCase: "Cas real",
+        navPlans: "Plans",
+        navFaq: "Dubtes",
+        headerExcl: "1 negoci per sector",
+        headerCta: "Auditoria 0\u00A0€",
+        heroKicker: "El Masnou i Maresme · Servei presencial",
+        heroH1: "Webs i Google Maps que porten <span>clients del poble</span>.",
+        heroSub: "Web ràpida sense quotes de servidor, fitxa de Google Maps optimitzada i expositor físic NFC + QR per sumar ressenyes reals.",
+        heroCta1: "Demanar auditoria gratuïta",
+        heroCta2: "Veure plans i preus",
+        trust1: "Auditoria en 24h",
+        trust2: "Fotos al local incloses",
+        trust3: "Sense permanència",
+        strip1Title: "Web ultraràpida (0\u00A0€ de servidor)",
+        strip1Desc: "Pensada perquè truquin, escriguin o vinguin.",
+        strip2Title: "Google Maps al 100%",
+        strip2Desc: "Categories, serveis, fotos i neteja de duplicats.",
+        strip3Title: "Expositor físic NFC + QR",
+        strip3Desc: "Metacrilat A6 al taulell: ressenya en 10 segons.",
+        compKicker: "La realitat al teu poble",
+        compTitle: "Passar desapercebut o ser la primera opció.",
+        compSub: "Un veí decideix en menys de 10 segons a quin negoci entra o truca.",
+        compBtnBad: "✕ Sense optimitzar",
+        compBtnGood: "✓ Amb LocalPick",
+        compBadBadge: "Sense optimitzar",
+        compBadMeta: "El que passa ara",
+        compBadTitle: "Negoci invisible a Google",
+        compBad1: "<strong>Perdut al mapa:</strong> gairebé ningú baixa; truquen als primers amb bona nota.",
+        compBad2: "<strong>Fitxa abandonada:</strong> sense fotos reals, horaris antics o fitxes duplicades.",
+        compBad3: "<strong>Sense web o web lenta:</strong> el client no veu clar què fas i marxa al del costat.",
+        compFootLbl: "Resultat",
+        compFootLbl2: "Resultat",
+        compBadFoot: "Veïns del poble acaben a la competència sense saber que existeixes.",
+        compGoodBadge: "Sistema LocalPick",
+        compGoodMeta: "Objectiu directe",
+        compGoodTitle: "Referent del teu poble",
+        compGood1: "<strong>Visibilitat sòlida a Maps:</strong> categories exactes i senyals locals per sortir primer.",
+        compGood2: "<strong>Imatge real i ressenyes:</strong> fotos pròpies i expositor NFC + QR que suma opinions.",
+        compGood3: "<strong>Web directa al gra:</strong> serveis clars i contacte en 1 clic des del mòbil.",
+        compGoodFoot: "Canal estable de clients nous que complementa el boca a boca tot l'any.",
+        methodKicker: "Què fem",
+        methodTitle: "4 peces concretes. Sense tecnicismes.",
+        m1Title: "Web ràpida a mida",
+        m1Desc: "Dissenyada per al mòbil i enfocada al teu canal real (trucades, WhatsApp o visites). Sense WordPress ni quotes de servidor.",
+        m1Tag1: "0\u00A0€ de servidor · Càrrega instantània",
+        m2Title: "Google Business Profile",
+        m2Desc: "Categories, serveis, descripció SEO local, revisió de fitxes duplicades i enllaç web amb seguiment de clics.",
+        m2Tag2: "SEO Local · Més visibilitat al mapa",
+        m3Title: "Fotos reals + marca polida",
+        m3Desc: "Venim 15 minuts al teu local, fem les fotos reals d'espai, producte i equip, i adaptem el teu logo i colors al format digital.",
+        m3Tag1: "Sessió presencial de 15 min inclosa",
+        m4Title: "Expositor NFC + QR de taulell",
+        m4Desc: "Suport personalitzat en metacrilat A6 (doble cara CA/ES) amb xip NFC i QR programats per rebre ressenyes en 10 segons.",
+        m4Tag1: "Suport físic programat inclòs",
+        caseKicker: "Cas verificat",
+        caseTitle: "Resultat real a El Masnou.",
+        caseBadge: "El Masnou · Baix Maresme",
+        caseDesc: "Van passar de no rebre cap trucada via internet a captar clients nous directament des de Google Maps a la seva zona.",
+        caseM1Val: "0 → Actiu",
+        caseM1Lbl: "Clients via Google",
+        caseM1Sub: "Més enllà del boca a boca",
+        caseM2Lbl: "A Google Maps",
+        caseM2Sub: "4,8 ★ · 23 ressenyes",
+        caseQuote: "«Abans no ens trucava ningú per internet. Ara ens entren clients nous directament des de Google Maps.»",
+        mapSearch: "jardineria i manteniment maresme",
+        mapVerified: "Verificat",
+        mapCat: "23 ressenyes · El Masnou",
+        mapBtn: "Vull això",
+        mapComp: "2. Competidor local (3,9 ★ · 6)",
+        mapNoWeb: "Sense web",
+        plansKicker: "Transparència total",
+        plansTitle: "Preus clars, sense permanència.",
+        p1Anchor1: "Agència a Barcelona: <s>1.200&nbsp;€ – 1.800&nbsp;€</s>",
+        p1Anchor2: "Tarifa local Maresme · 0\u00A0€ de servidor",
+        p1Badge: "Fase 1 · Pagament únic",
+        p1Name: "Pack Visibilitat Local",
+        p1Note: "50% inici (195\u00A0€) · 50% entrega (195\u00A0€)",
+        p1Cta: "Començar amb auditoria 0\u00A0€",
+        p1Item1: "<strong>Web ràpida (1 idioma)</strong> sense quotes de servidor.",
+        p1Item2: "<strong>Google Maps optimitzat</strong> + neteja de duplicats.",
+        p1Item3: "<strong>Sessió de 15 min de fotos reals</strong> + logo SVG.",
+        p1Item4: "<strong>1 Expositor físic NFC + QR</strong> A6 doble cara.",
+        p1Item5: "<strong>Textos legals, SEO local</strong> i Search Console.",
+        p1Item6: "<strong>1r mes de seguiment inclòs</strong> de cortesia.",
+        p1Foot1: "<strong>Extres:</strong> Bilingüe CA/ES (+90&nbsp;€) · Expositor extra (+25&nbsp;€).",
+        p1Foot2: "Domini (~12\u00A0€/any) a nom teu · Llest en 2–3 setmanes.",
+        p2Title: "Seguiment opcional (Mes 2+)",
+        p2Sub: "Compara els dos plans d'un cop d'ull. Sense permanència:",
+        billMonth: "Mensual",
+        billQuarter: "Trimestral <span class='save-badge'>Estalvia</span>",
+        mColFeat: "Què inclou",
+        baseTag: "Essencial",
+        proTag: "Complet",
+        fRevT: "Respostes a ressenyes",
+        fRevS: "SEO local + escut crítiques",
+        fPostT: "Publicacions a Maps",
+        fPostS: "Ofertes, novetats i fotos",
+        vPostBase: "1 / mes",
+        vPostPro: "3–4 / mes",
+        fEditT: "Canvis per WhatsApp",
+        fEditS: "Horaris, festius i avisos",
+        vEditBase: "1 / mes",
+        vEditPro: "Fins a 3",
+        fShieldT: "Escut Maps + Informes",
+        fShieldS: "Anti-canvis i resum 1 min",
+        fGeoT: "SEO i GEO trimestral",
+        fGeoS: "Optimització Google + IA",
+        fDomT: "Renovació de domini",
+        fDomS: "Anual inclosa",
+        baseCta: "Consultar Base",
+        proCta: "Consultar Pro",
+        plansDisc: "100% opcional i sense permanència. Si només vols la Fase 1 (390\u00A0€), la web segueix activa sense cap quota.",
+        plansDiscQ: "Pagament trimestral: Base surt a 45\u00A0€/mes i Pro a ~71\u00A0€/mes · Sense permanència.",
+        exclTag: "Garantia d'Exclusivitat Local",
+        exclTitle: "Només treballem amb 1 negoci per sector i municipi.",
+        exclDesc: "Quan treballem amb el teu negoci, bloquegem la teva especialitat al teu municipi. Mai treballarem per a la teva competència directa.",
+        exclCta: "Comprovar disponibilitat",
+        stepsKicker: "Com treballem",
+        stepsTitle: "En marxa en 3 passos.",
+        s1Title: "Auditoria gratuïta",
+        s1Badge: "24 h",
+        s1Desc: "Revisem la teva web i Google Maps i t'ensenyem què frena trucades davant la competència.",
+        s2Title: "Visita al local",
+        s2Badge: "15 min",
+        s2Desc: "Qüestionari curt perquè la web quedi al teu gust i sessió ràpida de fotos reals.",
+        s3Title: "Llançament + NFC",
+        s3Badge: "2–3 set.",
+        s3Desc: "Publiquem la web, deixem Maps al dia i t'entreguem l'expositor programat per sumar ressenyes.",
+        faqKicker: "Preguntes freqüents",
+        faqTitle: "Respostes clares abans de parlar.",
+        faq1Q: "No tinc temps per fer fotos ni escriure textos. Com ho fem?",
+        faq1A: "Ho fem nosaltres. Només ens calen 15 minuts al teu local per fer-te unes preguntes concretes i tirar les fotos reals. La redacció, el disseny i la configuració de Google Maps van 100% a càrrec nostre.",
+        faq2Q: "Hi ha alguna quota mensual obligatòria per mantenir la web activa?",
+        faq2A: "No. El Pack Visibilitat Local (390 €) és un pagament únic i inclou allotjament sense quotes mensuals de servidor. Només pagaràs la renovació del teu domini (~12 €/any). Els plans LocalPick Base i Pro són 100% opcionals.",
+        faq3Q: "El domini és meu? Què passa si ja tinc correu corporatiu (info@...)?",
+        faq3A: "El domini sempre va registrat al teu nom i propietat. Si ja tens domini i bústies de correu corporatiu actives, respectem intacta la configuració del teu correu perquè no perdis ni un sol missatge durant el canvi.",
+        faq4Q: "Què rebo exactament amb l'auditoria express gratuïta?",
+        faq4A: "Analitzem personalment la teva fitxa de Google Maps i la teva web davant de 2 competidors del teu poble, i t'entreguem un diagnòstic clar d'1 full amb les 3 millores prioritàries per guanyar més trucades i visites. Sense compromís.",
+        faq5Q: "Com funciona la garantia d'exclusivitat per sector?",
+        faq5A: "Només treballem amb un únic negoci de cada especialitat per municipi mentre duri el projecte i de forma continuada mentre mantinguis actiu un pla mensual.",
+        audKicker: "Auditoria Express Gratuïta · 24h",
+        audTitle: "Descobreix què pots millorar a Google sense compromís.",
+        audSub: "Escriu el teu negoci i poble (o prem el botó directament) i t'obriré el WhatsApp preparat.",
+        selTypeLbl: "1. Tipus de negoci (1 clic)",
+        pillComerc: "Comerç / Botiga",
+        pillClinica: "Clínica / Salut",
+        pillOfici: "Taller / Ofici",
+        pillHostaleria: "Restauració",
+        pillAltre: "Un altre",
+        lblBiz: "Nom del teu negoci <span>(opcional)</span>",
+        phBiz: "Ex. Nom del teu negoci...",
+        lblTown: "El teu poble o ciutat <span>(opcional)</span>",
+        phTown: "Ex. El Masnou, Premià de Mar...",
+        waPreviewLbl: "Missatge que s'obrirà al WhatsApp:",
+        waBtnText: "Demanar auditoria per WhatsApp",
+        ctaDirect: "Resposta directa per WhatsApp en menys de 24h · Sense compromís",
+        footerTagline: "Webs ràpides, Google Maps i sistemes de ressenyes per a negocis locals del Maresme.",
+        footerNavTitle: "Seccions",
+        footerContactTitle: "Contacte directe",
+        footerWaCta: "Escriure per WhatsApp",
+        footerLegal: "Avís Legal",
+        footerPrivacy: "Política de Privacitat",
+        mobWa: "Auditoria gratuïta (0\u00A0€)",
+        periodMonth: "/ mes",
+        periodQuarter: "/ trimestre",
+        waBase: "Hola Jan, m'interessa informació sobre el pla LocalPick Base.",
+        waPro: "Hola Jan, m'interessa informació sobre el pla LocalPick Pro.",
+        sectorLabels: {
+          comerc: "comerç / botiga",
+          clinica: "clínica / salut",
+          ofici: "taller / ofici",
+          hostaleria: "restauració / bar",
+          altre: ""
+        }
+      },
+      es: {
+        metaTitle: "LocalPick | Webs y Google Maps para negocios de El Masnou y el Maresme",
+        metaDesc: "Webs rápidas sin cuotas de servidor, optimización de Google Maps, fotos reales en el local y expositor NFC+QR para negocios de El Masnou y el Maresme. Pide tu auditoría gratuita.",
+        brandSub: "El Masnou · Maresme",
+        navMethod: "Qué hacemos",
+        navCase: "Caso real",
+        navPlans: "Planes",
+        navFaq: "Dudas",
+        headerExcl: "1 negocio por sector",
+        headerCta: "Auditoría 0\u00A0€",
+        heroKicker: "El Masnou y Maresme · Servicio presencial",
+        heroH1: "Webs y Google Maps que traen <span>clientes del pueblo</span>.",
+        heroSub: "Web rápida sin cuotas de servidor, ficha de Google Maps optimizada y expositor físico NFC + QR para sumar reseñas reales.",
+        heroCta1: "Pedir auditoría gratuita",
+        heroCta2: "Ver planes y precios",
+        trust1: "Auditoría en 24h",
+        trust2: "Fotos en local incluidas",
+        trust3: "Sin permanencia",
+        strip1Title: "Web ultrarrápida (0\u00A0€ de servidor)",
+        strip1Desc: "Pensada para que llamen, escriban o vengan.",
+        strip2Title: "Google Maps al 100%",
+        strip2Desc: "Categorías, servicios, fotos y limpieza de duplicados.",
+        strip3Title: "Expositor físico NFC + QR",
+        strip3Desc: "Metacrilato A6 en mostrador: reseña en 10 segundos.",
+        compKicker: "La realidad en tu pueblo",
+        compTitle: "Pasar desapercibido o ser la primera opción.",
+        compSub: "Un vecino decide en menos de 10 segundos a qué negocio entra o llama.",
+        compBtnBad: "✕ Sin optimizar",
+        compBtnGood: "✓ Con LocalPick",
+        compBadBadge: "Sin optimizar",
+        compBadMeta: "Lo que pasa ahora",
+        compBadTitle: "Negocio invisible en Google",
+        compBad1: "<strong>Perdido en el mapa:</strong> casi nadie baja; llaman a los primeros con buena nota.",
+        compBad2: "<strong>Ficha abandonada:</strong> sin fotos reales, horarios antiguos o fichas duplicadas.",
+        compBad3: "<strong>Sin web o web lenta:</strong> el cliente no ve claro qué haces y se va al de al lado.",
+        compFootLbl: "Resultado",
+        compFootLbl2: "Resultado",
+        compBadFoot: "Vecinos del pueblo acaban en la competencia sin saber que existes.",
+        compGoodBadge: "Sistema LocalPick",
+        compGoodMeta: "Objetivo directo",
+        compGoodTitle: "Referente de tu pueblo",
+        compGood1: "<strong>Visibilidad sólida en Maps:</strong> categorías exactas y señales locales para salir primero.",
+        compGood2: "<strong>Imagen real y reseñas:</strong> fotos propias y expositor NFC + QR que suma opiniones.",
+        compGood3: "<strong>Web directa al grano:</strong> servicios claros y contacto en 1 clic desde el móvil.",
+        compGoodFoot: "Canal estable de clientes nuevos que complementa el boca a boca todo el año.",
+        methodKicker: "Qué hacemos",
+        methodTitle: "4 piezas concretas. Sin tecnicismos.",
+        m1Title: "Web rápida a medida",
+        m1Desc: "Diseñada para móvil y enfocada a tu canal real (llamadas, WhatsApp o visitas). Sin WordPress ni cuotas de servidor.",
+        m1Tag1: "0\u00A0€ de servidor · Carga instantánea",
+        m2Title: "Google Business Profile",
+        m2Desc: "Categorías, servicios, descripción SEO local, revisión de fichas duplicadas y enlace web con seguimiento de clics.",
+        m2Tag2: "SEO Local · Más visibilidad en el mapa",
+        m3Title: "Fotos reales + marca pulida",
+        m3Desc: "Venimos 15 minutos a tu local, hacemos fotos reales del espacio, producto y equipo, y adaptamos tu logo y colores al entorno digital.",
+        m3Tag1: "Sesión presencial de 15 min incluida",
+        m4Title: "Expositor NFC + QR de mostrador",
+        m4Desc: "Soporte personalizado en metacrilato A6 (doble cara CA/ES) con chip NFC y QR programados para recibir reseñas en 10 segundos.",
+        m4Tag1: "Soporte físico programado incluido",
+        caseKicker: "Caso verificado",
+        caseTitle: "Resultado real en El Masnou.",
+        caseBadge: "El Masnou · Baix Maresme",
+        caseDesc: "Pasaron de no recibir ninguna llamada por internet a captar clientes nuevos directamente desde Google Maps en su zona.",
+        caseM1Val: "0 → Activo",
+        caseM1Lbl: "Clientes vía Google",
+        caseM1Sub: "Más allá del boca a boca",
+        caseM2Lbl: "En Google Maps",
+        caseM2Sub: "4,8 ★ · 23 reseñas",
+        caseQuote: "«Antes no nos llamaba nadie por internet. Ahora nos entran clientes nuevos directamente desde Google Maps.»",
+        mapSearch: "jardinería y mantenimiento maresme",
+        mapVerified: "Verificado",
+        mapCat: "23 reseñas · El Masnou",
+        mapBtn: "Quiero esto",
+        mapComp: "2. Competidor local (3,9 ★ · 6)",
+        mapNoWeb: "Sin web",
+        plansKicker: "Transparencia total",
+        plansTitle: "Precios claros, sin permanencia.",
+        p1Anchor1: "Agencia en Barcelona: <s>1.200&nbsp;€ – 1.800&nbsp;€</s>",
+        p1Anchor2: "Tarifa local Maresme · 0\u00A0€ de servidor",
+        p1Badge: "Fase 1 · Pago único",
+        p1Name: "Pack Visibilidad Local",
+        p1Note: "50% inicio (195\u00A0€) · 50% entrega (195\u00A0€)",
+        p1Cta: "Empezar con auditoría 0\u00A0€",
+        p1Item1: "<strong>Web rápida (1 idioma)</strong> sin cuotas de servidor.",
+        p1Item2: "<strong>Google Maps optimizado</strong> + limpieza de duplicados.",
+        p1Item3: "<strong>Sesión de 15 min de fotos reales</strong> + logo SVG.",
+        p1Item4: "<strong>1 Expositor físico NFC + QR</strong> A6 doble cara.",
+        p1Item5: "<strong>Textos legales, SEO local</strong> y Search Console.",
+        p1Item6: "<strong>1.er mes de seguimiento incluido</strong> de cortesía.",
+        p1Foot1: "<strong>Extras:</strong> Bilingüe CA/ES (+90&nbsp;€) · Expositor extra (+25&nbsp;€).",
+        p1Foot2: "Dominio (~12\u00A0€/año) a tu nombre · Listo en 2–3 semanas.",
+        p2Title: "Seguimiento opcional (Mes 2+)",
+        p2Sub: "Compara los dos planes de un vistazo. Sin permanencia:",
+        billMonth: "Mensual",
+        billQuarter: "Trimestral <span class='save-badge'>Ahorra</span>",
+        mColFeat: "Qué incluye",
+        baseTag: "Esencial",
+        proTag: "Completo",
+        fRevT: "Respuestas a reseñas",
+        fRevS: "SEO local + escudo críticas",
+        fPostT: "Publicaciones en Maps",
+        fPostS: "Ofertas, novedades y fotos",
+        vPostBase: "1 / mes",
+        vPostPro: "3–4 / mes",
+        fEditT: "Cambios por WhatsApp",
+        fEditS: "Horarios, festivos y avisos",
+        vEditBase: "1 / mes",
+        vEditPro: "Hasta 3",
+        fShieldT: "Escudo Maps + Informes",
+        fShieldS: "Anti-cambios y resumen 1 min",
+        fGeoT: "SEO y GEO trimestral",
+        fGeoS: "Optimización Google + IA",
+        fDomT: "Renovación de dominio",
+        fDomS: "Anual incluida",
+        baseCta: "Consultar Base",
+        proCta: "Consultar Pro",
+        plansDisc: "100% opcional y sin permanencia. Si solo quieres la Fase 1 (390\u00A0€), la web sigue activa sin ninguna cuota.",
+        plansDiscQ: "Pago trimestral: Base sale a 45\u00A0€/mes y Pro a ~71\u00A0€/mes · Sin permanencia.",
+        exclTag: "Garantía de Exclusividad Local",
+        exclTitle: "Solo trabajamos con 1 negocio por sector y municipio.",
+        exclDesc: "Cuando trabajamos con tu negocio, bloqueamos tu especialidad en tu municipio. Nunca trabajaremos para tu competencia directa.",
+        exclCta: "Comprobar disponibilidad",
+        stepsKicker: "Cómo trabajamos",
+        stepsTitle: "En marcha en 3 pasos.",
+        s1Title: "Auditoría gratuita",
+        s1Badge: "24 h",
+        s1Desc: "Revisamos tu web y Google Maps y te enseñamos qué frena llamadas frente a la competencia.",
+        s2Title: "Visita al local",
+        s2Badge: "15 min",
+        s2Desc: "Cuestionario corto para que la web quede a tu gusto y sesión rápida de fotos reales.",
+        s3Title: "Lanzamiento + NFC",
+        s3Badge: "2–3 sem.",
+        s3Desc: "Publicamos la web, dejamos Maps al día y te entregamos el expositor programado para sumar reseñas.",
+        faqKicker: "Preguntas frecuentes",
+        faqTitle: "Respuestas claras antes de hablar.",
+        faq1Q: "No tengo tiempo para hacer fotos ni escribir textos. ¿Cómo lo hacemos?",
+        faq1A: "Lo hacemos nosotros. Solo necesitamos 15 minutos en tu local para hacerte unas preguntas concretas y sacar las fotos reales. La redacción, el diseño y la configuración de Google Maps van 100% a nuestro cargo.",
+        faq2Q: "¿Hay alguna cuota mensual obligatoria para mantener la web activa?",
+        faq2A: "No. El Pack Visibilidad Local (390 €) es un pago único e incluye alojamiento sin cuotas mensuales de servidor. Solo pagarás la renovación de tu dominio (~12 €/año). Los planes LocalPick Base y Pro son 100% opcionales.",
+        faq3Q: "¿El dominio es mío? ¿Qué pasa si ya tengo correo corporativo (info@...)?",
+        faq3A: "El dominio siempre va registrado a tu nombre y propiedad. Si ya tienes dominio y buzones de correo corporativo activos, respetamos intacta la configuración de tu correo para que no pierdas ni un solo mensaje durante el cambio.",
+        faq4Q: "¿Qué recibo exactamente con la auditoría express gratuita?",
+        faq4A: "Analizamos personalmente tu ficha de Google Maps y tu web frente a 2 competidores de tu pueblo, y te entregamos un diagnóstico claro de 1 hoja con las 3 mejoras prioritarias para ganar más llamadas y visitas. Sin compromiso.",
+        faq5Q: "¿Cómo funciona la garantía de exclusividad por sector?",
+        faq5A: "Solo trabajamos con un único negocio de cada especialidad por municipio mientras dure el proyecto y de forma continuada mientras mantengas activo un plan mensual.",
+        audKicker: "Auditoría Express Gratuita · 24h",
+        audTitle: "Descubre qué puedes mejorar en Google sin compromiso.",
+        audSub: "Escribe tu negocio y pueblo (o pulsa el botón directamente) y te abriré el WhatsApp preparado.",
+        selTypeLbl: "1. Tipo de negocio (1 clic)",
+        pillComerc: "Comercio / Tienda",
+        pillClinica: "Clínica / Salud",
+        pillOfici: "Taller / Oficio",
+        pillHostaleria: "Restauración",
+        pillAltre: "Otro",
+        lblBiz: "Nombre de tu negocio <span>(opcional)</span>",
+        phBiz: "Ej. Nombre de tu negocio...",
+        lblTown: "Tu pueblo o ciudad <span>(opcional)</span>",
+        phTown: "Ej. El Masnou, Premià de Mar...",
+        waPreviewLbl: "Mensaje que se abrirá en WhatsApp:",
+        waBtnText: "Pedir auditoría por WhatsApp",
+        ctaDirect: "Respuesta directa por WhatsApp en menos de 24h · Sin compromiso",
+        footerTagline: "Webs rápidas, Google Maps y sistemas de reseñas para negocios locales del Maresme.",
+        footerNavTitle: "Secciones",
+        footerContactTitle: "Contacto directo",
+        footerWaCta: "Escribir por WhatsApp",
+        footerLegal: "Aviso Legal",
+        footerPrivacy: "Política de Privacidad",
+        mobWa: "Auditoría gratuita (0\u00A0€)",
+        periodMonth: "/ mes",
+        periodQuarter: "/ trimestre",
+        waBase: "Hola Jan, me interesa información sobre el plan LocalPick Base.",
+        waPro: "Hola Jan, me interesa información sobre el plan LocalPick Pro.",
+        sectorLabels: {
+          comerc: "comercio / tienda",
+          clinica: "clínica / salud",
+          ofici: "taller / oficio",
+          hostaleria: "restauración / bar",
+          altre: ""
+        }
+      }
+    };
+
+    let currentLang = 'ca';
+    let currentBilling = 'month';
+    let selectedSectorKey = 'comerc';
+
+    function setLang(lang) {
+      if (!i18n[lang]) return;
+      currentLang = lang;
+      const t = i18n[lang];
+
+      document.documentElement.lang = lang;
+      document.title = t.metaTitle;
+      const metaDesc = document.querySelector('meta[name="description"]');
+      if (metaDesc) metaDesc.setAttribute('content', t.metaDesc);
+
+      document.getElementById('lang-ca').setAttribute('aria-pressed', lang === 'ca' ? 'true' : 'false');
+      document.getElementById('lang-es').setAttribute('aria-pressed', lang === 'es' ? 'true' : 'false');
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.dataset.i18n;
+        if (t[key] !== undefined) el.textContent = t[key];
+      });
+
+      document.querySelectorAll('[data-i18n-html]').forEach(el => {
+        const key = el.dataset.i18nHtml;
+        if (t[key] !== undefined) el.innerHTML = t[key];
+      });
+
+      document.getElementById('input-biz').placeholder = t.phBiz;
+      document.getElementById('input-town').placeholder = t.phTown;
+
+      document.getElementById('cta-base').href = 'https://wa.me/34651785378?text=' + encodeURIComponent(t.waBase);
+      document.getElementById('cta-pro').href = 'https://wa.me/34651785378?text=' + encodeURIComponent(t.waPro);
+
+      try { localStorage.setItem('lp_lang', lang); } catch (e) {}
+
+      setBilling(currentBilling);
+      updateWaLink();
+    }
+
+    function toggleCompare(side) {
+      const bad = document.getElementById('card-bad');
+      const good = document.getElementById('card-good');
+      const btnBad = document.getElementById('btn-bad');
+      const btnGood = document.getElementById('btn-good');
+
+      if (side === 'bad') {
+        bad.classList.remove('hidden-mobile');
+        good.classList.add('hidden-mobile');
+        btnBad.className = 'active-bad';
+        btnGood.className = '';
+      } else {
+        good.classList.remove('hidden-mobile');
+        bad.classList.add('hidden-mobile');
+        btnGood.className = 'active-good';
+        btnBad.className = '';
+      }
+    }
+
+    function setBilling(mode) {
+      currentBilling = mode;
+      const t = i18n[currentLang];
+      const mBtn = document.getElementById('bill-month');
+      const qBtn = document.getElementById('bill-quarter');
+      const pBase = document.getElementById('price-base');
+      const perBase = document.getElementById('period-base');
+      const pPro = document.getElementById('price-pro');
+      const perPro = document.getElementById('period-pro');
+      const disc = document.getElementById('plans-note');
+
+      if (mode === 'quarter') {
+        mBtn.classList.remove('active');
+        qBtn.classList.add('active');
+        pBase.textContent = '135\u00A0€';
+        perBase.textContent = t.periodQuarter;
+        pPro.textContent = '215\u00A0€';
+        perPro.textContent = t.periodQuarter;
+        disc.textContent = t.plansDiscQ;
+      } else {
+        qBtn.classList.remove('active');
+        mBtn.classList.add('active');
+        pBase.textContent = '49\u00A0€';
+        perBase.textContent = t.periodMonth;
+        pPro.textContent = '79\u00A0€';
+        perPro.textContent = t.periodMonth;
+        disc.textContent = t.plansDisc;
+      }
+    }
+
+    function updateWaLink() {
+      const t = i18n[currentLang];
+      const biz = document.getElementById('input-biz').value.trim();
+      const town = document.getElementById('input-town').value.trim();
+      const sector = t.sectorLabels[selectedSectorKey] || '';
+
+      let msg = '';
+      if (currentLang === 'ca') {
+        msg = 'Hola Jan!';
+        if (biz && town) {
+          msg += ` Tinc el negoci "${biz}"${sector ? ' (' + sector + ')' : ''} a ${town}`;
+        } else if (biz) {
+          msg += ` Tinc el negoci "${biz}"${sector ? ' (' + sector + ')' : ''}`;
+        } else if (town) {
+          msg += ` Tinc un negoci${sector ? ' de ' + sector : ''} a ${town}`;
+        } else if (sector) {
+          msg += ` Tinc un negoci de ${sector}`;
+        } else {
+          msg += ' Vinc de localpick.es';
+        }
+        msg += " i m'agradaria demanar l'auditoria express gratuïta.";
+      } else {
+        msg = '¡Hola Jan!';
+        if (biz && town) {
+          msg += ` Tengo el negocio "${biz}"${sector ? ' (' + sector + ')' : ''} en ${town}`;
+        } else if (biz) {
+          msg += ` Tengo el negocio "${biz}"${sector ? ' (' + sector + ')' : ''}`;
+        } else if (town) {
+          msg += ` Tengo un negocio${sector ? ' de ' + sector : ''} en ${town}`;
+        } else if (sector) {
+          msg += ` Tengo un negocio de ${sector}`;
+        } else {
+          msg += ' Vengo de localpick.es';
+        }
+        msg += ' y me gustaría pedir la auditoría express gratuita.';
+      }
+
+      document.getElementById('wa-preview-text').textContent = msg;
+      const url = 'https://wa.me/34651785378?text=' + encodeURIComponent(msg);
+      document.getElementById('wa-dynamic-btn').href = url;
+      document.getElementById('footer-wa-link').href = url;
+    }
+
+    document.querySelectorAll('#sector-pills .choice-pill').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#sector-pills .choice-pill').forEach(b => b.dataset.active = 'false');
+        btn.dataset.active = 'true';
+        selectedSectorKey = btn.dataset.key;
+        updateWaLink();
+      });
+    });
+
+    document.getElementById('input-biz').addEventListener('input', updateWaLink);
+    document.getElementById('input-town').addEventListener('input', updateWaLink);
+
+    // Barra flotant mòbil intel·ligent: apareix només després del Hero i s'amaga en arribar a #auditoria o al footer
+    (function setupScrollUI() {
+      const bar = document.getElementById('mobile-bar');
+      const hero = document.getElementById('hero');
+      const audit = document.getElementById('auditoria');
+      const tabs = document.querySelectorAll('.mobile-tab');
+      const secIds = ['metode', 'cas-real', 'plans', 'dubtes'];
+
+      function onScroll() {
+        const y = window.scrollY;
+        const heroBottom = hero ? hero.offsetTop + hero.offsetHeight - 120 : 350;
+        const auditTop = audit ? audit.offsetTop - window.innerHeight + 120 : 99999;
+
+        if (bar) {
+          const shouldShow = y > heroBottom && y < auditTop;
+          bar.classList.toggle('is-hidden', !shouldShow);
+        }
+
+        // Marca la pestanya activa a la barra de navegació mòbil
+        let activeId = '';
+        for (const id of secIds) {
+          const el = document.getElementById(id);
+          if (el && y >= el.offsetTop - 150) {
+            activeId = id;
+          }
+        }
+        tabs.forEach(tab => {
+          tab.classList.toggle('active', tab.dataset.sec === activeId);
+        });
+      }
+
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', onScroll, { passive: true });
+      onScroll();
+    })();
+
+    // Idioma inicial: Català per defecte (o ?lang=es / preferència guardada)
+    (function initLang() {
+      const params = new URLSearchParams(window.location.search);
+      const urlLang = params.get('lang');
+      let saved = null;
+      try { saved = localStorage.getItem('lp_lang'); } catch (e) {}
+      if (urlLang === 'es' || (!urlLang && saved === 'es')) {
+        setLang('es');
+      } else {
+        setLang('ca');
+      }
+    })();
+  </script>
+</body>
+</html>
